@@ -1,0 +1,9 @@
+General directory for useful links
+
+## Hardware
+
+* Pi in the Sky module for Raspberry Pi: <http://www.pi-in-the-sky.com/>
+
+## Calculations
+
+* Balloon burst calculators: <http://habhub.org/calc/>, <https://www.stratoflights.com/en/tutorial/helium-calculator/>

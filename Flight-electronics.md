@@ -41,10 +41,18 @@
 * LORA modules?
   * Maybe useful also for tracking (by measuring signal strength from directional antenna from ground station)?
   * May have bad/no signal after landing
+  * ISM band only (I don't have radioamateur license) - 433 or 868 MHz
+  * Range at least 25 km
+  * RFM96 module?
 * GSM / 3G / 4G? 
   * In USA use of GSM (or cell phones in general) is not allowed any time not touching the ground, as per FCC 22.925
-  * Ban on mobile phones in aircrafts have been lifted in EU, is there any specific regulation for balloons?
+  * Ban on mobile phones in aircraft have been lifted in EU, is there any specific regulation for balloons?
   * May have bad/no signal in high altitudes
+* SPOT tracer?
+   * <https://www.findmespot.com/>
+* Sigfox?
+   * <https://www.simplecell.sk>
+   * Really small messages with really small rate, only if I manage to get special deal
 
 # Sensors
 

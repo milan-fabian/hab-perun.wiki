@@ -30,7 +30,7 @@
 * For tracking during flight and recovery
 * There is GPS in Galaxy Note 4, will it work in high altitudes?
   * Probably yes: <http://nightcrewlabs.com/projects/gilroy-ca/>, <https://web.stanford.edu/group/scpnt/gpslab/pubs/papers/Reid_IONGNSS_2011_CommercialGPSintheStratosphere.pdf>
-* Backup connected directly to Raspberry Pi would be nice, probably with external antenna
+* Backup GPS connected directly to Raspberry Pi would be nice, probably with external antenna
 
 # Radio
 
@@ -38,16 +38,27 @@
 * Transmission of position should be over two independent transmitters (preferably completely different technologies)
 * LORA modules?
   * Maybe useful also for tracking (by measuring signal strength from directional antenna from ground station)?
-* GSM? 
+  * May have bad/no signal after landing
+* GSM / 3G / 4G? 
   * In USA use of GSM (or cell phones in general) is not allowed any time not touching the ground, as per FCC 22.925
   * Ban on mobile phones in aircrafts have been lifted in EU, is there any specific regulation for balloons?
+  * May have bad/no signal in high altitudes
 
 # Sensors
 
 * Temperature
-* Pressure?
+  * External
+  * Internal?
+  * Raspberry Pi Zero CPU temperature
+  * Galaxy Note 4 Battery temeperature
+* Pressure
+  * Galaxy Note 4 has LPS25H sensor
 * Humidity?
-* Acceleration / gyroscope?
+* Acceleration / gyroscope
+  * Galaxy Note 4 has ICM20610 sensor
+* Magnometer?
+  * Galaxy Note 4 has AK09911C sensor
+  * Is there any use to this information?
 
 # Power
 

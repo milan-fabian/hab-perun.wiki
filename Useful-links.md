@@ -7,3 +7,4 @@ General directory for useful links
 ## Calculations
 
 * Balloon burst calculators: <http://habhub.org/calc/>, <https://www.stratoflights.com/en/tutorial/helium-calculator/>
+* Flight path calculators: <http://predict.habhub.org/>, <http://astra-planner.soton.ac.uk/>

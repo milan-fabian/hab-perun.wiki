@@ -10,6 +10,7 @@
 
 * 'Coz I got spare
 * Will it last?
+* How to position it (camera, GPS, sensors, microUSB cable...)?
 
 # Camera
 
@@ -30,6 +31,7 @@
 * For tracking during flight and recovery
 * There is GPS in Galaxy Note 4, will it work in high altitudes?
   * Probably yes: <http://nightcrewlabs.com/projects/gilroy-ca/>, <https://web.stanford.edu/group/scpnt/gpslab/pubs/papers/Reid_IONGNSS_2011_CommercialGPSintheStratosphere.pdf>
+  * Supports GPS and Glonass
 * Backup GPS connected directly to Raspberry Pi would be nice, probably with external antenna
 
 # Radio
@@ -52,7 +54,7 @@
   * Raspberry Pi Zero CPU temperature
   * Galaxy Note 4 Battery temeperature
 * Pressure
-  * Galaxy Note 4 has LPS25H sensor
+  * Galaxy Note 4 has LPS25H sensor - 260 to 1260 mbar - useful only up to cca 10 km
 * Humidity?
 * Acceleration / gyroscope
   * Galaxy Note 4 has ICM20610 sensor
@@ -63,3 +65,4 @@
 # Power
 
 * Powerbank or AA battery pack?
+* How long will internal Galaxy Note 4 battery last? Gotta test it with GPS, GSM, camera and sensor readings on

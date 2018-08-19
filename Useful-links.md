@@ -12,3 +12,8 @@ General directory for useful links
 ## Similar projects
 
 * Ikaros, Slovakia, 2012 <https://ikaros2012.wordpress.com/>
+* <http://stsproject.net/>
+
+## Guides etc.
+
+* https://ukhas.org.uk/

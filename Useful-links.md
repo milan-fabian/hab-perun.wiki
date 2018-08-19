@@ -8,3 +8,7 @@ General directory for useful links
 
 * Balloon burst calculators: <http://habhub.org/calc/>, <https://www.stratoflights.com/en/tutorial/helium-calculator/>
 * Flight path calculators: <http://predict.habhub.org/>, <http://astra-planner.soton.ac.uk/>
+
+## Similar projects
+
+* Ikaros, Slovakia, 2012 <https://ikaros2012.wordpress.com/>

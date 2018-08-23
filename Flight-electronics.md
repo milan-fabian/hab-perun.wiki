@@ -7,13 +7,15 @@
 * 1 GHz single core, 512 MB RAM 
 * Micro SD card storage, size?
 * With mounted Pi In The Sky module (<https://store.uputronics.com/index.php?route=product/product&path=62&product_id=96>)
+* Weight: 60g
 
 ### Samsung Galaxy Note 4
 
 * 'Coz I got spare
 * Will it last?
 * How to position it (camera, GPS, sensors, microUSB cable...)?
-* Dimensions: 153.5 x 78.6 x 8.5 mm 
+* Dimensions: 153.5 x 78.6 x 8.5 mm
+* Weight: 176 g
 
 # Camera
 

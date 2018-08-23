@@ -6,7 +6,7 @@ General directory for useful links
 
 ## Calculations
 
-* Balloon burst calculators: <http://habhub.org/calc/>, <https://www.stratoflights.com/en/tutorial/helium-calculator/>
+* Balloon burst calculators: <http://habhub.org/calc/>, <https://www.stratoflights.com/en/tutorial/helium-calculator/>, <https://htmlpreview.github.io/?https://github.com/TechplexEngineer/balloon_burst/blob/master/index.html>
 * Flight path calculators: <http://predict.habhub.org/>, <http://astra-planner.soton.ac.uk/>
 
 ## Similar projects

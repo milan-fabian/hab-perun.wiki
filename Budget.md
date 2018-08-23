@@ -1,0 +1,4 @@
+| Item          | Seller        | Price         |
+| ------------- | ------------- | ------------- |
+| Raspberry Pi Zero + Pi In The Sky Zero kit  | [Uputronics, UK](https://store.uputronics.com/index.php?route=product/product&path=62&product_id=96) | 240 GBP + shipping 10 GBP |
+| Pi In The Sky kit + 433 Mhz LORA | [Uputronics, UK](https://store.uputronics.com/index.php?route=product/product&path=62&product_id=52)  | 170 GBP + shipping 10 GBP |

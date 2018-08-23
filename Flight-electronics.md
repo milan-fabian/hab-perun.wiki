@@ -16,7 +16,12 @@
 # Camera
 
 * At least two cameras
-* Most important: side (horizon facing) and down (Earth facing); also interesting could be top (balloon facing), more sides or 45° angle between down and side (this one could be hard to position)
+* Positions (from most to least important):
+  * Down (Earth) facing
+  * Side (horizon) facing
+  * Top (balloon) facing
+  * 45° angle between down and side (this one could be hard to position)
+  * More side (horizon) facing
 * Hot to solve fogging?
 
 ### Raspberry Pi Camera Module
@@ -35,9 +40,9 @@
 * There is GPS in Galaxy Note 4, will it work in high altitudes?
   * Probably yes: <http://nightcrewlabs.com/projects/gilroy-ca/>, <https://web.stanford.edu/group/scpnt/gpslab/pubs/papers/Reid_IONGNSS_2011_CommercialGPSintheStratosphere.pdf>
   * Supports GPS and Glonass
-* UBlox GPS receiver on Pi In The Sky
+* UBlox GPS receiver on Pi In The Sky (probably model [MAX-M8C](https://www.u-blox.com/sites/default/files/MAX-M8-FW3_DataSheet_%28UBX-15031506%29.pdf))
   * Should work up to 50km
-  * Maybe replace antenna with something better?
+  * Maybe replace antenna with something better? However, MAX-M8C probably supports only passive antenna (no external power supply)
 
 # Radio
 

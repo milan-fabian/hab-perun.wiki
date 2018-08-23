@@ -1,5 +1,11 @@
 # Balloon
 
+### Manufacturers
+
+* Kaymont <https://www.kaymont.com/habphotography>
+* Pawan <http://www.pawanexport.com/>
+* Hwoyee <http://www.hwoyee.com/>
+
 # Helium
 
 ### Supliers

@@ -4,7 +4,7 @@
 
 * 1 GHz single core, 512 MB RAM 
 * Micro SD card storage, size?
-* W or non-W version?
+* With mounted Pi In The Sky module (<https://store.uputronics.com/index.php?route=product/product&path=62&product_id=96>)
 
 ### Samsung Galaxy Note 4
 
@@ -35,46 +35,39 @@
 * There is GPS in Galaxy Note 4, will it work in high altitudes?
   * Probably yes: <http://nightcrewlabs.com/projects/gilroy-ca/>, <https://web.stanford.edu/group/scpnt/gpslab/pubs/papers/Reid_IONGNSS_2011_CommercialGPSintheStratosphere.pdf>
   * Supports GPS and Glonass
-* Backup GPS connected directly to Raspberry Pi would be nice, probably with external antenna
+* UBlox GPS receiver on Pi In The Sky
+  * Should work up to 50km
+  * Maybe replace antenna with something better?
 
 # Radio
 
 * Transmission of position, (at least) some pictures and some sensor data during flight
 * Transmission of position should be over two independent transmitters (preferably completely different technologies)
-* LORA modules?
+* RTTY module on Pi In The Sky
+  * 434Mhz Radiometrix MTX2 RTTY radio
+* LORA module on Pi In The Sky
   * Maybe useful also for tracking (by measuring signal strength from directional antenna from ground station)?
   * May have bad/no signal after landing
-  * ISM band only (I don't have radioamateur license) - 433 or 868 MHz
-  * Range at least 25 km
-  * RFM96 module?
-* GSM / 3G / 4G? 
+  * ISM band only (I don't have radioamateur license) - 433 MHz
+  * Antenna?
+  * Range?
+* GSM / 3G / 4G
   * In USA use of GSM (or cell phones in general) is not allowed any time not touching the ground, as per FCC 22.925
   * Ban on mobile phones in aircraft have been lifted in EU, is there any specific regulation for balloons?
   * May have bad/no signal in high altitudes - actual height may vary, but don't expect connection above 3km
+* APRS
+  * Pi In The Sky board contains it, but I WON'T use it as I don't have required radioamateur license
 * SPOT tracer?
   * <https://www.findmespot.com/>
 * Sigfox?
   * <https://www.simplecell.sk>
   * Really small messages with really small rate, only if I manage to get special deal
 
-# Pi In The Sky
-
-* Alternative for GPS and radio
-* Contains:
-  * Raspberry Pi Zero board
-  * 434Mhz Radiometrix MTX2 RTTY radio
-  * LoRa radio
-  * Temperature sensor
-  * UBlox GPS receiver
-  * Power regulator
-* <https://store.uputronics.com/index.php?route=product/product&path=62&product_id=96> £250 including shipping
-* Another Pi In The Sky with regular Raspberry Pi would be needed as receiver, total £421.67
-
 # Sensors
 
 * Temperature
   * External
-  * Internal?
+  * Internal - sensor on Pi In The Sky board
   * Raspberry Pi Zero CPU temperature
   * Galaxy Note 4 Battery temeperature
 * Pressure
@@ -89,4 +82,5 @@
 # Power
 
 * Powerbank or AA battery pack?
+* Pi In The Sky contains 0.5A power regulator with input voltage 1.4V to 5.5V 
 * How long will internal Galaxy Note 4 battery last? Gotta test it with GPS, GSM, camera and sensor readings on

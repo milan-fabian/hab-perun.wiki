@@ -53,7 +53,8 @@
 * LORA module on Pi In The Sky
   * Maybe useful also for tracking (by measuring signal strength from directional antenna from ground station)?
   * May have bad/no signal after landing
-  * ISM band only (I don't have radioamateur license) - 433 MHz
+  * ISM band 433 MHz
+  * Probably model [HopeRF RFM98W-433S2](www.hoperf.com/upload/rf/RFM95_96_97_98W.pdf)
   * Antenna?
   * Range?
 * GSM / 3G / 4G
@@ -61,7 +62,7 @@
   * Ban on mobile phones in aircraft have been lifted in EU, is there any specific regulation for balloons?
   * May have bad/no signal in high altitudes - actual height may vary, but don't expect connection above 3km
 * APRS
-  * Pi In The Sky board contains it, but I WON'T use it as I don't have required radioamateur license
+  * Pi In The Sky board (maybe?) contains it, but I WON'T use it as I don't have required radioamateur license
 * SPOT tracer?
   * <https://www.findmespot.com/>
 * Sigfox?

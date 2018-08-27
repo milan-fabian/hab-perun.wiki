@@ -76,16 +76,17 @@
 # Sensors
 
 * Temperature
-  * External
+  * External - outside temperature might me less than -50 °C at 10km
+     * DHT22 is not recommended, it won't read lower than -55 °C
   * Internal - sensor on Pi In The Sky board
   * Raspberry Pi Zero CPU temperature
   * Galaxy Note Battery temeperature
 * Pressure
   * Galaxy Note has LPS25H sensor - 260 to 1260 mbar - useful only up to cca 10 km (per specifications)
-* Humidity?
+* Humidity ?
 * Acceleration / gyroscope
   * Galaxy Note has ICM20610 sensor
-* Magnometer?
+* Magnometer ?
   * Galaxy Note has AK09911C sensor
   * Is there any use to this information?
 

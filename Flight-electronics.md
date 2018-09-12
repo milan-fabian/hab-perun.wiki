@@ -43,6 +43,7 @@
 * For tracking during flight and recovery
 * There is GPS in Galaxy Note, will it work in high altitudes?
   * Probably yes: <http://nightcrewlabs.com/projects/gilroy-ca/>, <https://web.stanford.edu/group/scpnt/gpslab/pubs/papers/Reid_IONGNSS_2011_CommercialGPSintheStratosphere.pdf>
+  * Tested in airplane around 11km, got position pretty fast
   * Supports GPS and Glonass
 * UBlox GPS receiver on Pi In The Sky (probably model [MAX-M8C](https://www.u-blox.com/sites/default/files/MAX-M8-FW3_DataSheet_%28UBX-15031506%29.pdf))
   * Should work up to 50km

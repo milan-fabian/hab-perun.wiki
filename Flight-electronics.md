@@ -91,6 +91,28 @@
   * Galaxy Note has AK09911C sensor
   * Is there any use to this information?
 
+List of sensor available on Galaxy Note 4:
+```
+Sensor name="ICM20610 Acceleration Sensor", vendor="Invensense", version=1, type=1, maxRange=39.2266, resolution=0.0011971008, power=0.25, minDelay=5000 
+Sensor name="ICM20610 Gyroscope Sensor", vendor="Invensense", version=1, type=4, maxRange=34.906586, resolution=0.0010652645, power=6.1, minDelay=5000 
+Sensor name="ICM20610 Gyroscope sensor UnCalibrated", vendor="Invensense", version=1, type=16, maxRange=34.906586, resolution=0.0010652645, power=6.1, minDelay=5000 
+Sensor name="AK09911C Magnetic field Sensor", vendor="Asahi Kasei Microdevices", version=1, type=2, maxRange=2000.0, resolution=0.06, power=6.0, minDelay=10000 
+Sensor name="AK09911C Magnetic Sensor UnCalibrated", vendor="Asahi Kasei Microdevices", version=1, type=14, maxRange=1200.0, resolution=0.06, power=6.0, minDelay=10000 
+Sensor name="LPS25H Barometer Sensor", vendor="STMicroelectronics", version=1, type=6, maxRange=1013.25, resolution=1.0, power=1.0, minDelay=180000 
+Sensor name="TMG399X Proximity Sensor", vendor="AMS, Inc.", version=1, type=8, maxRange=8.0, resolution=8.0, power=0.75, minDelay=0 
+Sensor name="TMG399X RGB Sensor", vendor="AMS, Inc.", version=1, type=5, maxRange=60000.0, resolution=1.0, power=0.75, minDelay=200000 
+Sensor name="SAMSUNG Step Detector Sensor", vendor="Samsung Inc.", version=1, type=18, maxRange=1.0, resolution=1.0, power=0.3, minDelay=0 
+Sensor name="SAMSUNG Step Counter Sensor", vendor="Samsung Inc.", version=1, type=19, maxRange=100000.0, resolution=1.0, power=0.3, minDelay=0 
+Sensor name="SAMSUNG Significant Motion Sensor", vendor="Samsung Inc.", version=2, type=17, maxRange=1.0, resolution=1.0, power=0.3, minDelay=-1 
+Sensor name="Game Rotation Vector", vendor="Invensense", version=1, type=15, maxRange=1.0, resolution=5.9604645E-8, power=6.1, minDelay=10000 
+Sensor name="Rotation Vector", vendor="Invensense", version=1, type=11, maxRange=1.0, resolution=5.9604645E-8, power=6.0, minDelay=10000 
+Sensor name="MAX86902 UV", vendor="MAXIM", version=1, type=65565, maxRange=65535.0, resolution=1.0, power=1.0, minDelay=1000000 
+Sensor name="Screen Orientation Sensor", vendor="Samsung Electronics", version=3, type=65558, maxRange=255.0, resolution=255.0, power=0.25, minDelay=0 
+Sensor name="Orientation Sensor", vendor="Samsung Electronics", version=1, type=3, maxRange=360.0, resolution=0.00390625, power=6.0, minDelay=10000 
+Sensor name="Gravity Sensor", vendor="Samsung Electronics", version=3, type=9, maxRange=19.6133, resolution=5.9604645E-8, power=6.0, minDelay=10000 
+Sensor name="Linear Acceleration Sensor", vendor="Samsung Electronics", version=3, type=10, maxRange=19.6133, resolution=5.9604645E-8, power=6.0, minDelay=10000
+```
+
 # Power
 
 * Powerbank or AA battery pack?

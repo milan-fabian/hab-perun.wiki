@@ -66,6 +66,7 @@
   * In USA use of GSM (or cell phones in general) is not allowed any time not touching the ground, as per FCC 22.925
   * Ban on mobile phones in aircraft have been lifted in EU, is there any specific regulation for balloons?
   * May have bad/no signal in high altitudes - actual height may vary, but don't expect connection above 3km
+  * Data usage: ~2KB per status message + ~200KB per image -> two transmissions per minute = 24MB per hour
 * APRS
   * Pi In The Sky board (maybe?) contains it, but I WON'T use it as I don't have required radioamateur license
 * SPOT tracer?
@@ -117,4 +118,4 @@ Sensor name="Linear Acceleration Sensor", vendor="Samsung Electronics", version=
 
 * Powerbank or AA battery pack?
 * Pi In The Sky contains 0.5A power regulator with input voltage 1.4V to 5.5V 
-* Internal Galaxy Note battery can last more than 11 hours with GPS, WiFi, camera and sensor readings on (every 30 seconds), gotta test it also with GSM/3G
+* Internal Galaxy Note battery can last more than 16 hours with GPS, WiFi, camera and sensor readings on (every 30 seconds), gotta test it also with GSM/3G

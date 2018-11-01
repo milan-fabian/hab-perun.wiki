@@ -26,7 +26,7 @@
   * Top (balloon) facing
   * 45° angle between down and side (this one could be hard to position)
   * More side (horizon) facing
-* Hot to solve fogging?
+* How to solve fogging?
 
 ### Raspberry Pi Camera Module
 
@@ -117,4 +117,4 @@ Sensor name="Linear Acceleration Sensor", vendor="Samsung Electronics", version=
 
 * Powerbank or AA battery pack?
 * Pi In The Sky contains 0.5A power regulator with input voltage 1.4V to 5.5V 
-* How long will internal Galaxy Note battery last? Gotta test it with GPS, GSM, camera and sensor readings on
+* Internal Galaxy Note battery can last more than 11 hours with GPS, WiFi, camera and sensor readings on (every 30 seconds), gotta test it also with GSM/3G

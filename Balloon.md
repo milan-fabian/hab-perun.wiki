@@ -20,3 +20,4 @@
   * At least 19 x 12 x 8 cm on the inside, at least 2 cm thick walls
   * Inside lined with aluminum foil
   * Outside lined with aluminum foil (= radar reflector), light reflector (= for searching in the dark) and something that absorbs sunshine (= heat up the box in high altitudes)
+  * Estimated weight: 50 g

@@ -1,6 +1,6 @@
 # LoRa receiver
 
-* Pi In The Sky board connected to regular Raspberry Pi (<https://store.uputronics.com/index.php?route=product/product&path=62&product_id=52>)
+* LoRa board connected to regular Raspberry Pi (<https://store.uputronics.com/index.php?route=product/product&path=61&product_id=68>)
 
 # RTTY receiver
 

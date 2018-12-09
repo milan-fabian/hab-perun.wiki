@@ -9,3 +9,4 @@
 # Server receiver
 
 * Server connected to internet, receiving data sent by Galaxy Note over GSM
+* Java Spring WebApp, saving sensor readings into PostgreSQL and images to filesystem

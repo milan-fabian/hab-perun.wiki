@@ -45,6 +45,7 @@
   * Probably yes: <http://nightcrewlabs.com/projects/gilroy-ca/>, <https://web.stanford.edu/group/scpnt/gpslab/pubs/papers/Reid_IONGNSS_2011_CommercialGPSintheStratosphere.pdf>
   * Tested in airplane around 11km, got position pretty fast
   * Supports GPS and Glonass
+  * Antenna is probably near the Power button
 * UBlox GPS receiver on Pi In The Sky (probably model [MAX-M8C](https://www.u-blox.com/sites/default/files/MAX-M8-FW3_DataSheet_%28UBX-15031506%29.pdf))
   * Should work up to 50km
   * Maybe replace antenna with something better? However, MAX-M8C probably supports only passive antenna (no external power supply)
@@ -82,13 +83,13 @@
      * DHT22 is not recommended, it won't read lower than -55 °C
   * Internal - sensor on Pi In The Sky board
   * Raspberry Pi Zero CPU temperature
-  * Galaxy Note Battery temeperature
+  * Galaxy Note Battery temperature
 * Pressure
   * Galaxy Note has LPS25H sensor - 260 to 1260 mbar - useful only up to cca 10 km (per specifications)
 * Humidity ?
 * Acceleration / gyroscope
   * Galaxy Note has ICM20610 sensor
-* Magnometer ?
+* Magnetometer ?
   * Galaxy Note has AK09911C sensor
   * Is there any use to this information?
 

@@ -4,7 +4,7 @@
 
 # RTTY receiver
 
-* USB SDR dongle + laptop
+* USB SDR dongle + laptop or regular Raspberry Pi
 
 # Server receiver
 

@@ -38,6 +38,11 @@
 
 * 5312×2988
 
+### Other camers
+
+* No unused USB port left, so USB webcam is not an option
+* I2C camera, max. resolution 640x480, [OV7670 chipset](https://www.aliexpress.com/item/OV7670-30FPS-VGA-Camera-Module-SCCB-interface-compatible-with-I2C-interface-Acrylic-Bracket-Plastic-Case-for/32874854503.html?spm=2114.search0104.3.3.30a71945kxBmGL&ws_ab_test=searchweb0_0,searchweb201602_1_10065_10068_319_317_10696_10084_453_454_10083_10618_10307_10820_10821_538_10303_537_536_10059_10884_10887_100031_321_322_10103_5735411,searchweb201603_2,ppcSwitch_0&algo_expid=cab35b03-f70e-45c9-86b3-14b03dd85baa-0&algo_pvid=cab35b03-f70e-45c9-86b3-14b03dd85baa), is it worth it?
+
 # GPS
 
 * For tracking during flight and recovery

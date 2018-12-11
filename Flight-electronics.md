@@ -125,12 +125,12 @@ Sensor name="Linear Acceleration Sensor", vendor="Samsung Electronics", version=
 
 ### Raspberry Pi
 
-* Based on [https://github.com/PiInTheSky/pits]
-* [https://github.com/milan-fabian/hab-perun/tree/master/pi]
+* Based on <https://github.com/PiInTheSky/pits>
+* <https://github.com/milan-fabian/hab-perun/tree/master/pi>
 
 ### Galaxy Note 4
 
-* Android app, running as a service - [https://github.com/milan-fabian/hab-perun/tree/master/android-app]
+* Android app, running as a service - <https://github.com/milan-fabian/hab-perun/tree/master/android-app>
 
 ### Interconnection
 

@@ -5,6 +5,7 @@
 # RTTY receiver
 
 * USB SDR dongle + laptop or regular Raspberry Pi
+* Maybe similar WebApp as on Server receiver?
 
 # Server receiver
 

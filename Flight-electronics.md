@@ -120,3 +120,20 @@ Sensor name="Linear Acceleration Sensor", vendor="Samsung Electronics", version=
 * Powerbank or AA battery pack?
 * Pi In The Sky contains 0.5A power regulator with input voltage 1.4V to 5.5V 
 * Internal Galaxy Note battery can last more than 16 hours with GPS, WiFi, camera and sensor readings on (every 30 seconds), gotta test it also with GSM/3G
+
+# Software
+
+### Raspberry Pi
+
+* Based on [https://github.com/PiInTheSky/pits]
+* [https://github.com/milan-fabian/hab-perun/tree/master/pi]
+
+### Galaxy Note 4
+
+* Android app, running as a service - [https://github.com/milan-fabian/hab-perun/tree/master/android-app]
+
+### Interconnection
+
+* USB cable from Raspberry Pi (OTG port) to Galaxy Note 4
+* Android Debug Bridge (adb) running on Raspberry Pi
+* Communication probably via adb port-forwarding? Both devices connecting to "localhost"

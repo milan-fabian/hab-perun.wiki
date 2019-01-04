@@ -1,6 +1,7 @@
 # LoRa receiver
 
 * LoRa board connected to regular Raspberry Pi (<https://store.uputronics.com/index.php?route=product/product&path=61&product_id=68>)
+* Running lora-gateway sofware (<https://github.com/PiInTheSky/lora-gateway>)
 
 # RTTY receiver
 

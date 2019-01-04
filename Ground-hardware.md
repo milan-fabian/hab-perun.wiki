@@ -3,13 +3,13 @@
 * LoRa board connected to regular Raspberry Pi (<https://store.uputronics.com/index.php?route=product/product&path=61&product_id=68>)
 * Running lora-gateway sofware (<https://github.com/PiInTheSky/lora-gateway>)
   * It can output received data as well as signal information through TCP port in JSON format (config ServerPort) - maybe useful?
-* YAGI 434MHz antenna?
+* YAGI 434MHz antennaon SMA connector?
 
 # RTTY receiver
 
 * USB SDR dongle on regular Raspberry Pi
   * <https://ukhas.org.uk/projects:dl-fldigi:install-raspbian>
-* YAGI 434MHz antenna?
+* YAGI 434MHz antenna
 * Maybe similar WebApp as on Server receiver?
 
 # Server receiver

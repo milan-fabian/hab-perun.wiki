@@ -62,13 +62,13 @@
 * Transmission of position should be over two independent transmitters (preferably completely different technologies)
 * RTTY module on Pi In The Sky
   * 434Mhz Radiometrix MTX2 RTTY radio
-  * Antenna? (connector on Pi In The Sky is closer to GPIO pins) <https://ukhas.org.uk/guides:payload_antenna>
+  * Antenna? (SMA connector on Pi In The Sky is closer to GPIO pins) <https://ukhas.org.uk/guides:payload_antenna>
 * LORA module on Pi In The Sky
   * Maybe useful also for tracking (by measuring signal strength from directional antenna from ground station)?
   * May have bad/no signal after landing
   * ISM band 433 MHz
   * Probably model [HopeRF RFM98W-433S2](www.hoperf.com/upload/rf/RFM95_96_97_98W.pdf)
-  * Antenna? (connector on Pi In The Sky is closer to power connector) <https://ukhas.org.uk/guides:payload_antenna>
+  * Antenna? (SMA connector on Pi In The Sky is closer to power connector) <https://ukhas.org.uk/guides:payload_antenna>
   * Range?
 * GSM / 3G / 4G
   * In USA use of GSM (or cell phones in general) is not allowed any time not touching the ground, as per FCC 22.925
@@ -76,7 +76,7 @@
   * May have bad/no signal in high altitudes - actual height may vary, but don't expect connection above 3km
   * Data usage: ~2KB per status message + ~200KB per image -> two transmissions per minute = 24MB per hour
 * APRS
-  * Pi In The Sky Zero board doesn't contain it and also I CANT'T use it as I don't have required radioamateur license
+  * Pi In The Sky Zero board doesn't contain it and also I CAN'T use it as I don't have required radioamateur license
 * SPOT tracer?
   * <https://www.findmespot.com/>
 * Sigfox?

@@ -67,7 +67,7 @@
   * Maybe useful also for tracking (by measuring signal strength from directional antenna from ground station)?
   * May have bad/no signal after landing
   * ISM band 433 MHz
-  * Probably model [HopeRF RFM98W-433S2](www.hoperf.com/upload/rf/RFM95_96_97_98W.pdf)
+  * Probably model [HopeRF RFM98W-433S2](https://github.com/sparkfun/ESP32_LoRa_1Ch_Gateway/blob/master/Documentation/RFM95_96_97_98W.pdf)
   * Antenna? (SMA connector on Pi In The Sky is closer to power connector) <https://ukhas.org.uk/guides:payload_antenna>
   * Range?
 * GSM / 3G / 4G

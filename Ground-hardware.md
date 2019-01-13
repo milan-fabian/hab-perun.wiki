@@ -9,6 +9,7 @@
 
 * USB SDR dongle on regular Raspberry Pi
   * <https://ukhas.org.uk/projects:dl-fldigi:install-raspbian>
+  * <http://www.pi-in-the-sky.com/index.php?id=decoding-with-dl-fldigi>
 * YAGI 434MHz antenna
 * Maybe similar WebApp as on Server receiver?
 

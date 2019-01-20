@@ -144,4 +144,4 @@ Sensor name="Linear Acceleration Sensor", vendor="Samsung Electronics", version=
 * USB cable from Raspberry Pi (OTG port) to Galaxy Note 4
 * Android Debug Bridge (adb) running on Raspberry Pi
 * Communication probably via adb port-forwarding - both devices connecting to "localhost"
-* Control Galaxy Note 4 charging from RPi? https://android.stackexchange.com/a/169430
+* Control Galaxy Note 4 charging from RPi? ~~https://android.stackexchange.com/a/169430~~ tested, not working

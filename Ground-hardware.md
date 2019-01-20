@@ -2,7 +2,7 @@
 
 * LoRa board connected to regular Raspberry Pi (<https://store.uputronics.com/index.php?route=product/product&path=61&product_id=68>)
 * Running lora-gateway sofware (<https://github.com/PiInTheSky/lora-gateway>)
-  * It can output received data as well as signal information through TCP port in JSON format (config ServerPort) - maybe useful?
+  * It can output received data as well as signal information through TCP port in JSON format (config ServerPort) or just raw data (=no formatting, ASCII text as received, config DataPort) - maybe useful?
 * YAGI 434MHz antenna on SMA connector?
 
 # RTTY receiver

@@ -21,3 +21,6 @@
   * Inside partially lined with aluminum foil (= thermal protection, but keep in mind GPS and GSM antenna)
   * Outside lined with aluminum foil (= radar reflector), light reflector (= for searching in the dark) and something that absorbs sunshine (= heat up the box in high altitudes)
   * Estimated weight: 50 g
+  * Sellers:
+    * https://www.polystyreny.com/Polystyrenovy-termobox-s-vikem-L-d29.htm?tab=description
+    * https://www.masiarske-potreby.sk/termo-boxy/al-pac-polystyrenove-izolacne-boxy-zelene-pre-potravinarske-zasobniky--1230.html

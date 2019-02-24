@@ -87,18 +87,19 @@
 
 * Temperature
   * External - outside temperature might me less than -50 °C at 10km
-     * DHT22 is not recommended, it won't read lower than -55 °C
+     * BMP280, range: -40°C to 80°C, connected to RPi (SPI or I2C?)
   * Internal - sensor on Pi In The Sky board
   * Raspberry Pi Zero CPU temperature
   * Galaxy Note Battery temperature
 * Pressure
-  * Galaxy Note has LPS25H sensor - 260 to 1260 mbar - useful only up to cca 10 km (per specifications)
-* Humidity ?
+  * Galaxy Note has LPS25H sensor - 260 to 1260 hPa - useful only up to cca 10 km (per specifications)
+  * BMP280, range: 300 to 1100 hPa
+* Humidity
+  * BMP280, range: 0% to 100%
 * Acceleration / gyroscope
   * Galaxy Note has ICM20610 sensor
-* Magnetometer ?
+* Magnetometer
   * Galaxy Note has AK09911C sensor
-  * Is there any use to this information?
 
 List of sensor available on Galaxy Note 4:
 ```

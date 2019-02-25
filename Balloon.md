@@ -24,4 +24,4 @@
   * Sellers:
     * https://www.polystyreny.com/Polystyrenovy-termobox-s-vikem-L-d29.htm?tab=description
     * https://www.masiarske-potreby.sk/termo-boxy/al-pac-polystyrenove-izolacne-boxy-zelene-pre-potravinarske-zasobniky--1230.html
-* Total weight (box + hardware) approximatelly 490 g
+* Total weight (box + hardware) approximately 490 g

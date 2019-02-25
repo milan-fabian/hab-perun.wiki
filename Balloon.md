@@ -20,7 +20,7 @@
   * At least 21 x 12 x 8 cm on the inside, at least 1,5 cm thick walls
   * Inside partially lined with aluminum foil (= thermal protection, but keep in mind GPS and GSM antenna)
   * Outside lined with aluminum foil (= radar reflector), light reflector (= for searching in the dark) and something that absorbs sunshine (= heat up the box in high altitudes)
-  * Estimated weight: 50 g
+  * Estimated weight: 140 g
   * Sellers:
     * https://www.polystyreny.com/Polystyrenovy-termobox-s-vikem-L-d29.htm?tab=description
     * https://www.masiarske-potreby.sk/termo-boxy/al-pac-polystyrenove-izolacne-boxy-zelene-pre-potravinarske-zasobniky--1230.html

@@ -88,7 +88,7 @@
 
 * Temperature
   * External - outside temperature might me less than -50 °C at 10km
-     * BMP280, range: -40°C to 80°C, connected to RPi (SPI or I2C?)
+     * BMP280, range: -40°C to 80°C, connected to RPi (I2C - VCC to PIN1, GND to PIN6, SCL to PIN5, SDA to PIN3)
   * Internal - sensor on Pi In The Sky board
   * Raspberry Pi Zero CPU temperature
   * Galaxy Note Battery temperature
